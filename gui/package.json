@@ -19,7 +19,7 @@
   "author": "Martin Diekhoff",
   "license": "MIT",
   "devDependencies": {
-    "electron": "^40.8.0",
+    "electron": "^42.11.16",
     "electron-builder": "^26.8.1"
   },
   "build": {
