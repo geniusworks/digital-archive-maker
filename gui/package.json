@@ -27,6 +27,7 @@
     "productName": "Digital Archive Maker",
     "mac": {
       "category": "public.app-category.utilities",
+      "identity": "-",
       "target": [
         {
           "target": "dmg",
