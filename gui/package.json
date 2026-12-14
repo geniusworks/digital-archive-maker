@@ -20,13 +20,14 @@
   "license": "MIT",
   "devDependencies": {
     "electron": "^42.11.16",
-    "electron-builder": "^26.8.1"
+    "electron-builder": "^26.18.0"
   },
   "build": {
     "appId": "works.genius.digital-archive-maker",
     "productName": "Digital Archive Maker",
     "mac": {
       "category": "public.app-category.utilities",
+      "identity": "-",
       "target": [
         {
           "target": "dmg",
