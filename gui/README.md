@@ -15,7 +15,7 @@ Electron-based GUI wrapper for the `dam` CLI.
 For developers wanting to contribute:
 
 ### Prerequisites
-- Node.js 18+ and npm (Python deps handled by `make install-deps`)
+- Node.js 22.12+ and npm (Electron 42 requires it; Python deps handled by `make install-deps`)
 
 ### Run in development
 ```bash
